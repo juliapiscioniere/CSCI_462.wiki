@@ -1,0 +1,1 @@
+Welcome to the CSCI_462 wiki! My name is Julia Piscioniere and this is my blog for the Computer Engineering Practicum. I am a senior data science major and am graduating in May. My plans following graduation are to take a gap year in Charleston and apply to graduate schools. 
